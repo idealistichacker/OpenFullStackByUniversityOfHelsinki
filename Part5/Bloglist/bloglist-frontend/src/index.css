@@ -1,0 +1,35 @@
+/* h1 {
+  color: green;
+
+  font-style: italic;
+}
+
+.error {
+  color: red;
+  background: lightgrey;
+  font-size: 20px;
+  border-style: solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+} */
+ body {
+  background-color: #020205; /* 极深的黑色背景 */
+  color: #e0e0e0;            /* 让普通文字变成浅灰色，否则看不见 */
+  font-family: 'Courier New', monospace; /* 可选：把整个网页变成黑客风 */
+}
+
+/* 顺便修一下你的 Notification 样式，让它在黑底上也能看清 */
+.error {
+  color: #ff0033;
+  background: #2a0000;
+  border: 1px solid #ff0033;
+  /* ...其他样式 */
+}
+
+.success {
+  color: #00ff99;
+  background: #002a1a;
+  border: 1px solid #00ff99;
+  /* ...其他样式 */
+}

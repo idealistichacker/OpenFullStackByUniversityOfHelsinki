@@ -1,0 +1,11 @@
+PUT http://localhost:3003/api/blogs/6981b40739ca663479c900cb HTTP/1.1
+content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkplcnJ5IiwiaWQiOiI2OTc3NGZkN2VjYjkxYzE4ZGVmZWQwNDAiLCJpYXQiOjE3NzAxMTEzNTcsImV4cCI6MTc3MDExNDk1N30.tYYBjBEgoaOmyIAVTR49iFvFaTEvVnf35VpTnt0vKD4
+
+{
+    "title": "Finish Exercises 5.5",
+    "author": "testuser2",
+    "url": "sdfkjhsdklfjlk",
+    "likes": 2999,
+    "user": "69774fd7ecb91c18defed040"
+}
