@@ -67,13 +67,13 @@ const Blog = ({ blog, handleLikeButtonClick, errorMessage, user, handleRemoveBut
   return (
     <div style={blogStyle}>
       <div>
-        {visible ? details() : pfofile()}
-        {/* <div style={hideWhenVisible}>
+        {/* {visible ? details() : pfofile()} */}
+        <div style={hideWhenVisible} className='profiledBlog'>
           {pfofile()}
         </div>
-        <div style={showWhenVisible}>
+        <div style={showWhenVisible} className="detailedBlog">
           {details()}
-        </div> */}
+        </div>
       </div>
     </div>
   )}

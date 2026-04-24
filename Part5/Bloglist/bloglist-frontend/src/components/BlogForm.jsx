@@ -27,6 +27,7 @@ const BlogForm = ({ handleSubmit, errorMessage, successMessage }) => {
           <label>
             title
             <input
+              placeholder='write title here...'
               type="text"
               value={title}
               onChange={({ target }) => setTitle(target.value)}
@@ -37,6 +38,7 @@ const BlogForm = ({ handleSubmit, errorMessage, successMessage }) => {
           <label>
             author
             <input
+              placeholder='write author here...'
               type="text"
               value={author}
               onChange={({ target }) => setAuthor(target.value)}
@@ -47,6 +49,7 @@ const BlogForm = ({ handleSubmit, errorMessage, successMessage }) => {
           <label>
             url
             <input
+              placeholder='write url here...'
               type="text"
               value={url}
               onChange={({ target }) => setUrl(target.value)}

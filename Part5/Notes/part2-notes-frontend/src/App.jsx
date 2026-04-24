@@ -154,7 +154,7 @@ const App = () => {
       {!user && loginForm()}
       {user && (
         <div>
-          <p>{user.name} logged in</p>
+          <p>{user.username} logged in</p>
           {noteForm()}
         </div>
       )}

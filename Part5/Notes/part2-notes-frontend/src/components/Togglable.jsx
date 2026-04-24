@@ -1,7 +1,6 @@
-import { useState, useImperativeHandle, forwardRef } from 'react'
+import { useState, useImperativeHandle } from 'react'
 
-
-const Togglable = forwardRef((props, ref) => {
+const Togglable = ({buttonLabel, ref, children}) => {
   const [visible, setVisible] = useState(false)
 
   const hideWhenVisible = { display: visible ? 'none' : '' }
@@ -18,16 +17,50 @@ const Togglable = forwardRef((props, ref) => {
   return (
     <div>
       <div style={hideWhenVisible}>
-        <button onClick={toggleVisibility}>{props.buttonLabel}</button>
+        <button onClick={toggleVisibility}>{buttonLabel}</button>
       </div>
       <div style={showWhenVisible}>
-        {props.children}
+        {children}
         <button onClick={toggleVisibility}>cancel</button>
       </div>
     </div>
   )
-})
+}
 
 Togglable.displayName = 'Togglable'
 
 export default Togglable
+
+// import { useState, useImperativeHandle, forwardRef } from 'react'
+
+
+// const Togglable = forwardRef((props, ref) => {
+//   const [visible, setVisible] = useState(false)
+
+//   const hideWhenVisible = { display: visible ? 'none' : '' }
+//   const showWhenVisible = { display: visible ? '' : 'none' }
+
+//   const toggleVisibility = () => {
+//     setVisible(!visible)
+//   }
+
+//   useImperativeHandle(ref, () => {
+//     return { toggleVisibility }
+//   })
+
+//   return (
+//     <div>
+//       <div style={hideWhenVisible}>
+//         <button onClick={toggleVisibility}>{props.buttonLabel}</button>
+//       </div>
+//       <div style={showWhenVisible}>
+//         {props.children}
+//         <button onClick={toggleVisibility}>cancel</button>
+//       </div>
+//     </div>
+//   )
+// })
+
+// Togglable.displayName = 'Togglable'
+
+// export default Togglable
